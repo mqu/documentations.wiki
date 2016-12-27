@@ -6,12 +6,7 @@ links :
  - http://www.funtoo.org/BTRFS_Fun#Using_snapshots_for_system_recovery_.28aka_Back_to_the_Future.29
 
 
-    links :
-     - https://gist.github.com/wesbarnett/bcbd6217ee08c7d3581f68258a25413a
-     - https://github.com/Antynea/grub-btrfs
-     - http://www.funtoo.org/BTRFS_Fun#Using_snapshots_for_system_recovery_.28aka_Back_to_the_Future.29
-    
-    
+
     marc@ubuntu:~$ sudo bash
     [sudo] Mot de passe de marc : 
     root@ubuntu:~# 
